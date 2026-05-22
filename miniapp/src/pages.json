@@ -1,0 +1,56 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": { "navigationBarTitleText": "发现商单", "enablePullDownRefresh": true }
+    },
+    {
+      "path": "pages/order/detail",
+      "style": { "navigationBarTitleText": "商单详情" }
+    },
+    {
+      "path": "pages/login/index",
+      "style": { "navigationBarTitleText": "登录", "navigationBarBackgroundColor": "#667eea", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/my/index",
+      "style": { "navigationBarTitleText": "我的" }
+    },
+    {
+      "path": "pages/blogger/verify",
+      "style": { "navigationBarTitleText": "实名认证" }
+    },
+    {
+      "path": "pages/blogger/verify-status",
+      "style": { "navigationBarTitleText": "认证状态" }
+    },
+    {
+      "path": "pages/blogger/profile",
+      "style": { "navigationBarTitleText": "博主资料" }
+    },
+    {
+      "path": "pages/blogger/applications",
+      "style": { "navigationBarTitleText": "我的接单" }
+    },
+    {
+      "path": "pages/merchant/post",
+      "style": { "navigationBarTitleText": "发布商单", "navigationBarBackgroundColor": "#764ba2", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/merchant/orders",
+      "style": { "navigationBarTitleText": "我的商单" }
+    },
+    {
+      "path": "pages/merchant/applicants",
+      "style": { "navigationBarTitleText": "接单申请" }
+    }
+  ],
+  "tabBar": {
+    "color": "#999",
+    "selectedColor": "#764ba2",
+    "list": [
+      { "pagePath": "pages/index/index", "text": "发现", "iconPath": "static/tab-home.png", "selectedIconPath": "static/tab-home-active.png" },
+      { "pagePath": "pages/my/index", "text": "我的", "iconPath": "static/tab-my.png", "selectedIconPath": "static/tab-my-active.png" }
+    ]
+  }
+}
